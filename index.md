@@ -62,7 +62,7 @@ section: inicio
       <a class="button" href="{{ "/descargas" | relative_url }}">Descargar app</a>
       <a class="button secondary" href="{{ "/faq" | relative_url }}">Cómo funciona</a>
     </div>
-    <p class="muted">Disponible exclusivamente para Android en Google Play.</p>
+    <p class="muted">Disponible para Android en Google Play y para iOS en App Store.</p>
   </div>
   <div>
     
