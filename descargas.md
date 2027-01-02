@@ -44,7 +44,7 @@ Descarga la aplicación oficial y más reciente de YoVerifico. Es la única form
     <p class="muted">Haz clic en el botón para ir directamente a la App Store en tu iPhone o iPad.</p>
 
     <div class="store-badge-wrap">
-      <a id="btnAppStore" href="https://apps.apple.com/app/yo-verifico/id6853237963" target="_blank" rel="noopener noreferrer">
+      <a id="btnAppStore" href="https://apps.apple.com/mx/app/yo-verifico/id6853237963" target="_blank" rel="noopener noreferrer">
         <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
              alt="Descárgalo en el App Store"
              style="width: 100%; max-width: 220px;">
@@ -123,7 +123,7 @@ Descarga la aplicación oficial y más reciente de YoVerifico. Es la única form
 (function () {
   const API_EVENTO_URL = "https://api.yoverifico.com.mx/api/metricas/descargas/evento";
   const ANDROID_PLAY_URL = "https://play.google.com/store/apps/details?id=com.yoverifico.app";
-  const IOS_APP_STORE_URL = "https://apps.apple.com/app/yo-verifico/id6853237963";
+  const IOS_APP_STORE_URL = "https://apps.apple.com/mx/app/yo-verifico/id6853237963";
   const RETARDO_REDIRECT_MS = 1500;
   const TIMEOUT_METRICA_MS = 1200;
 
